@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: telegram-gpt4-bot
+    env: node
+    plan: free
+    branch: main
+    buildCommand: 'npm install'
+    startCommand: 'node bot-final.js'
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: WEBHOOK_URL
+        sync: false
+

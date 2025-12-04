@@ -1,0 +1,19 @@
+{
+  "name": "telegram-gpt4-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot powered by OpenAI GPT-4 (Arabic support)",
+  "main": "bot-final.js",
+  "scripts": {
+    "start": "node bot-final.js",
+    "start:basic": "node bot.js",
+    "start:advanced": "node bot-advanced.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "telegraf": "^4.12.2",
+    "openai": "^4.0.0",
+    "sqlite3": "^5.1.6"
+  }
+}
